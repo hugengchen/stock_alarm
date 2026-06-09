@@ -1,0 +1,23 @@
+stocks:
+  - code: "603986"
+    name: "兆易创新"
+  - code: "000725"
+    name: "京东方A"
+  - code: "603629"
+    name: "利通电子"
+
+thresholds:
+  # 冲高回落阈值数组(%)，从小到大，每个级别触发一次通知
+  pullback_levels: [1.3, 1.5, 2.0, 2.5]
+  # 触底反弹阈值数组(%)，从小到大，每个级别触发一次通知h
+  bounce_levels: [1.0, 1.5, 2.0]
+  # 炸板回落阈值数组(%)，相对涨停价的跌幅
+  limit_break_levels: [0.5, 1.0]
+
+poll_interval: 5
+
+alerts:
+  terminal: true
+  serverchan:
+    enabled: false
+    key: "your_serverchan_key_here"
